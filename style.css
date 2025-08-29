@@ -1,0 +1,48 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.mainbox {
+    width: 500px;
+    height: 50px;
+    border: 1px solid grey;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+    margin-left: 20px;
+}
+
+#postbox {
+    width: 80%;
+    background-color: rgba(128, 128, 128, 0.566);
+    color: grey;
+    border-radius: 5px;
+}
+
+.image {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.top  {
+    display: flex;
+    justify-content: space-around;
+}
+
+.bottom {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    align-content: flex-end;
+    margin-top: 5px;   
+}   
+
+.fa-solid {
+    color: purple;
+}
